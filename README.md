@@ -25,3 +25,9 @@ python main.py --gpu 0 --dataset cifar10 --name CAFAR10_IR100_cabrm --loss_fn ca
 
 python main.py --gpu 0 --dataset cifar10 --name CAFAR10_IR50_cabrm --loss_fn cabrm --imb_ratio 50 --use_norm --cos --cutout --aug_type autoaug_cifar --wd 5e-4 --lr_decay 0.1 --lr 0.15 --epochs 400
 ```
+
+## References
+
+https://github.com/sumyeongahn/CUDA_LTR/
+https://github.com/FlamieZhu/Balanced-Contrastive-Learning
+https://github.com/quotation2520/dbm_ltr
